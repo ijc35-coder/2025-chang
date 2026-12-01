@@ -6,7 +6,7 @@ technologies: [Engineering standards, sociotechnical landscapes, engineering reg
 image: /assets/images/ethics.png
 ---
 
-# Engineering Ethics and Social Responsibility: The Boeing 737 MAX
+# A Holistic Analysis of the Boeing 737 MAX Incident 
 
 In MAE 4300, I explored the ethical responsibilities of engineers and the broader social consequences of engineering decisions through a case study of the Boeing 737 MAX. The crashes involving Lion Air Flight 610 and Ethiopian Airlines Flight 302 demonstrate how engineering failures can arise not only from technical design flaws but also from organizational pressures, inadequate communication, and conflicting stakeholder interests. Through the Luegenbiehl framework and the ASME Code of Ethics, I identified and evaluated three major ethical issues surrounding the development and certification of the aircraft.
 
