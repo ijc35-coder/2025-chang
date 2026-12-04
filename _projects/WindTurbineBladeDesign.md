@@ -13,7 +13,7 @@ In our senior Mechanical Engineering Fluids and Heat Transfer Laboratory, we wer
 <!-- Blade during testing -->
 <figure class="inline-image-l">
   <img src="{{ '/assets/images/blade.png' | relative_url }}" alt="BladeTurbineTesting">
-  <figcaption>'Blade During Testing</figcaption>
+  <figcaption>Blade During Testing</figcaption>
 </figure>
 
 We hypothesized that an increased camber would generate greater lift at lower angles of attack, allowing the blade to maintain higher torque to produce greater shaft power at higher rotational speeds. To ensure our blade could withstand the expected aerodynamic loads during testing, we also evaluated the structural feasibility of the design. Using a MATLAB model we developed which incorporated thin airfoil theory, we calculated a theoretical maximum stress of 0.716 MPa, significantly below the 55 MPa flexural strength of our 3D-printing material, Accura 25.
@@ -23,7 +23,7 @@ We tested our modified blade in a wind tunnel at a wind speed of approximately 3
 <!-- PowerCurve -->
 <figure class="inline-image-l">
   <img src="{{ '/assets/images/bladegraph.png' | relative_url }}" alt="PowerCurve">
-  <figcaption>'Power curve comparison of NACA 4412 (Blade 7) and NACA 8412 (New Design) blades at approximately 5 m/s.</figcaption>
+  <figcaption>Power curve comparison of NACA 4412 (Blade 7) and NACA 8412 (New Design) blades at approximately 5 m/s.</figcaption>
 </figure>
 
 My contribution to this design project was focused on analyzing the experimental data and developing MATLAB visualizations to compare the modified NACA 8412 blade against the baseline NACA 4412 blade design. Through these visualizations we could easily evaluate our hypothesis and see how camber affects blade performance. I also helped to develop the MATLAB script which calculated the blade’s theoretical maximum stress under aerodynamic loading to ensure our blade would remain within the material’s allowable stress limits throughout testing.
