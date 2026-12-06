@@ -10,6 +10,12 @@ image: /assets/images/bladeprint.png
 
 In our senior Mechanical Engineering Fluids and Heat Transfer Laboratory, we were tasked with designing and testing blades for a small-scale wind turbine. Our group chose to investigate how increasing airfoil camber affects aerodynamic performance and shaft power generation. Using a blade from a previous laboratory experiment as our baseline (named Blade #7), we modified its NACA 4412 airfoil to a NACA 8412, doubling the maximum camber from 4% to 8% while keeping all other aspects of the original blade geometry constant. Our objective was to determine whether increased camber could improve wind turbine power generation. 
 
+<!-- Blade Close-up -->
+<figure class="inline-image-l">
+  <img src="{{ '/assets/images/bladehand.png' | relative_url }}" alt="BladeinHand">
+  <figcaption>Blade Close-up</figcaption>
+</figure>
+
 <!-- Blade during testing -->
 <figure class="inline-image-l">
   <img src="{{ '/assets/images/blade.png' | relative_url }}" alt="BladeTurbineTesting">
